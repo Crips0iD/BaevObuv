@@ -1,0 +1,22 @@
+﻿<Window x:Class="BaevObuv.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Вход — ООО «Обувь»" Height="400" Width="500"
+        FontFamily="{StaticResource MainFont}"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="30">
+        <Border Background="#7FFF00" Padding="10" VerticalAlignment="Top">
+            <TextBlock Text="ООО «Обувь»" FontSize="18" FontWeight="Bold"/>
+        </Border>
+
+        <StackPanel VerticalAlignment="Center" Margin="0,60,0,0">
+            <Label Content="Логин (email):" FontWeight="Bold"/>
+            <TextBox Name="LoginBox" FontSize="14" Padding="5"/>
+            <Label Content="Пароль:" FontWeight="Bold"/>
+            <PasswordBox Name="PasswordBox" FontSize="14" Padding="5" Margin="0,0,0,15"/>
+            <Button Content="Войти" FontSize="14" Padding="15,8" HorizontalAlignment="Center" Width="150" Click="LoginButton_Click"/>
+            <Button Content="Гость" FontSize="14" Padding="15,8" HorizontalAlignment="Center" Width="150" Margin="10,20,0,0" Click="GuestButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

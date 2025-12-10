@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="3631613507ea45489ca75124c3ffca6f" Name="Diagram1" ZoomLevel="55">
+        <EntityTypeShape EntityType="Baev_Novozentsev_DB_PaymentModel.ЕдиницыИзмерения" Width="1.5" PointX="0.75" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Baev_Novozentsev_DB_PaymentModel.Заказы" Width="1.5" PointX="5.25" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Baev_Novozentsev_DB_PaymentModel.Категории" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Baev_Novozentsev_DB_PaymentModel.Пользователи" Width="1.5" PointX="3" PointY="13.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Baev_Novozentsev_DB_PaymentModel.Поставщики" Width="1.5" PointX="0.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Baev_Novozentsev_DB_PaymentModel.Производители" Width="1.5" PointX="0.75" PointY="10.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Baev_Novozentsev_DB_PaymentModel.ПунктыВыдачи" Width="1.5" PointX="3" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Baev_Novozentsev_DB_PaymentModel.Роли" Width="1.5" PointX="0.75" PointY="13.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Baev_Novozentsev_DB_PaymentModel.СтатусыЗаказа" Width="1.5" PointX="3" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Baev_Novozentsev_DB_PaymentModel.Товары" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="Baev_Novozentsev_DB_PaymentModel.FK_Товары_ЕдиницыИзмерения" ManuallyRouted="false" />
+        <AssociationConnector Association="Baev_Novozentsev_DB_PaymentModel.FK_Заказы_Пользователи" ManuallyRouted="false" />
+        <AssociationConnector Association="Baev_Novozentsev_DB_PaymentModel.FK_Заказы_ПунктыВыдачи" ManuallyRouted="false" />
+        <AssociationConnector Association="Baev_Novozentsev_DB_PaymentModel.FK_Заказы_Статусы" ManuallyRouted="false" />
+        <AssociationConnector Association="Baev_Novozentsev_DB_PaymentModel.FK_Заказы_Товары" ManuallyRouted="false" />
+        <AssociationConnector Association="Baev_Novozentsev_DB_PaymentModel.FK_Товары_Категории" ManuallyRouted="false" />
+        <AssociationConnector Association="Baev_Novozentsev_DB_PaymentModel.FK_Пользователи_Роли" ManuallyRouted="false" />
+        <AssociationConnector Association="Baev_Novozentsev_DB_PaymentModel.FK_Товары_Поставщики" ManuallyRouted="false" />
+        <AssociationConnector Association="Baev_Novozentsev_DB_PaymentModel.FK_Товары_Производители" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
